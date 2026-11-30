@@ -2,7 +2,8 @@
 
 Random number generators to simulate DNA, select which DNA sites affect the trait, and simulate genetic effects at these DNA sites
 & simulate environmental effects (possibly GxE)
-Substitution effects to sites multiply by haplotype and genotype allele dosages
+Substitution effects to sites multiply by haplotype and genotype allele dosages.
+
 Mean 10
 Site effects +1 +2 -1 +1
 Haplotype 1  0 1 1 1 -> 0 +2 -1 1 -> 1
