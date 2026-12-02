@@ -19,3 +19,8 @@ P = G+E+ (GXE) (lets consider no GxE, and a positive environment of 2)\
 # Simulating traits 
 AlphaSimR simulates traits by defining the type of trait genetic effects, number of DNA sites controlling trait\
 mean, genetic variance and environmental variance
+
+Response to selection = h2 x S\
+Heritability = VA/VP\
+Selection differential = Xs - Xp\
+Next gen mean = Xcurrent + R
